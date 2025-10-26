@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "nombre": "Ana López",
+    "edad": 22,
+    "genero": "Femenino",
+    "amigos": {
+      "2": 5,
+      "3": 3,
+      "5": 2
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "Carlos Pérez",
+    "edad": 25,
+    "genero": "Masculino",
+    "amigos": {
+      "1": 5,
+      "4": 4,
+      "6": 3
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "María Gómez",
+    "edad": 20,
+    "genero": "Femenino",
+    "amigos": {
+      "1": 3,
+      "7": 4
+    }
+  },
+  {
+    "id": 4,
+    "nombre": "Luis Rodríguez",
+    "edad": 28,
+    "genero": "Masculino",
+    "amigos": {
+      "2": 4,
+      "5": 5,
+      "8": 2
+    }
+  },
+  {
+    "id": 5,
+    "nombre": "Sofía Martínez",
+    "edad": 24,
+    "genero": "Femenino",
+    "amigos": {
+      "1": 2,
+      "4": 5,
+      "9": 3
+    }
+  },
+  {
+    "id": 6,
+    "nombre": "Andrés Herrera",
+    "edad": 27,
+    "genero": "Masculino",
+    "amigos": {
+      "2": 3,
+      "8": 4
+    }
+  },
+  {
+    "id": 7,
+    "nombre": "Valentina Ruiz",
+    "edad": 21,
+    "genero": "Femenino",
+    "amigos": {
+      "3": 4,
+      "9": 5
+    }
+  },
+  {
+    "id": 8,
+    "nombre": "Diego Ramírez",
+    "edad": 26,
+    "genero": "Masculino",
+    "amigos": {
+      "4": 2,
+      "6": 4,
+      "10": 3
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "Camila Torres",
+    "edad": 23,
+    "genero": "Femenino",
+    "amigos": {
+      "5": 3,
+      "7": 5,
+      "10": 2
+    }
+  },
+  {
+    "id": 10,
+    "nombre": "Javier Morales",
+    "edad": 29,
+    "genero": "Masculino",
+    "amigos": {
+      "8": 3,
+      "9": 2
+    }
+  }
+]
