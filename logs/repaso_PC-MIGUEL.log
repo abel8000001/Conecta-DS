@@ -1,0 +1,544 @@
+2025-10-27 23:25:37 [main] INFO  Main - Inicio del programa principal: cargando perfiles...
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Mapa de usuarios limpiado antes de cargar.
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Intentando cargar archivo perfiles.json...
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Archivo encontrado en classpath.
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Iniciando carga de perfiles desde JSON...
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=Ana López, edad=22, genero=Femenino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Ana López
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Ana López (ID: 1)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=Carlos Pérez, edad=25, genero=Masculino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Carlos Pérez
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Carlos Pérez (ID: 2)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=3, nombre=María Gómez, edad=20, genero=Femenino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: María Gómez
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: María Gómez (ID: 3)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=4, nombre=Luis Rodríguez, edad=28, genero=Masculino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Luis Rodríguez
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Luis Rodríguez (ID: 4)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=5, nombre=Sofía Martínez, edad=24, genero=Femenino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Sofía Martínez
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Sofía Martínez (ID: 5)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=6, nombre=Andrés Herrera, edad=27, genero=Masculino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Andrés Herrera
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Andrés Herrera (ID: 6)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=7, nombre=Valentina Ruiz, edad=21, genero=Femenino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Valentina Ruiz
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Valentina Ruiz (ID: 7)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=8, nombre=Diego Ramírez, edad=26, genero=Masculino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Diego Ramírez
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Diego Ramírez (ID: 8)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=9, nombre=Camila Torres, edad=23, genero=Femenino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Camila Torres
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Camila Torres (ID: 9)
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Creando nuevo perfil con ID=10, nombre=Javier Morales, edad=29, genero=Masculino
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Perfil creado correctamente: Javier Morales
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfil cargado: Javier Morales (ID: 10)
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 1 y 2
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 1 y 3
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 1 y 5
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 2 y 1
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 2 y 4
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 2 y 6
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 3 y 1
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 3 y 7
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 4 y 2
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 4 y 5
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 4 y 8
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 5 y 1
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 5 y 4
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 5 y 9
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 6 y 2
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 6 y 8
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 7 y 3
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 7 y 9
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 8 y 4
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 8 y 6
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 8 y 10
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 9 y 5
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 9 y 7
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 9 y 10
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 10 y 8
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Amistad añadida entre 10 y 9
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=1 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=1
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=2 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=2
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=3 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=3
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=4 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=4
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=5 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=5
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=6 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=6
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=7 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=7
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=8 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=8
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=9 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=9
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=10 con tamaño=11
+2025-10-27 23:25:37 [main] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=10
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Perfiles cargados exitosamente desde archivo JSON.
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Lector de archivo cerrado correctamente.
+2025-10-27 23:25:37 [main] INFO  Main - Perfiles cargados desde archivo JSON.
+2025-10-27 23:25:37 [main] INFO  Main - Construyendo mapeo de IDs de usuarios...
+2025-10-27 23:25:37 [main] INFO  Main - Construyendo lista de aristas del grafo...
+2025-10-27 23:25:37 [main] INFO  Main - Perfiles cargados exitosamente: 10
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:25:37 [main] INFO  Main - Generando sugerencias para el usuario: Ana López (id=1)
+2025-10-27 23:25:37 [main] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (sin filtros) para userID: 1
+2025-10-27 23:25:37 [main] INFO  Model.MotorSugerencias - Generando sugerencias para userID: 1
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 2
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 4
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 6
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 3
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 7
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 5
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 4
+2025-10-27 23:25:37 [main] INFO  Model.RedSocial - Buscando perfil con ID: 9
+2025-10-27 23:25:37 [main] INFO  Model.MotorSugerencias - Se generaron 4 sugerencias para userID 1
+2025-10-27 23:25:37 [main] INFO  Model.MotorSugerencias - Sugerencias generadas correctamente (sin filtros) para userID: 1
+2025-10-27 23:25:37 [main] INFO  Main - Sugerencias generadas correctamente para Ana López: 4 resultados.
+2025-10-27 23:25:37 [main] INFO  Main - Iniciando visualización del grafo completo de la red...
+2025-10-27 23:25:37 [main] INFO  Service.GraphVisualizer - Inicializando GraphVisualizer con 10 nodos y 13 aristas.
+2025-10-27 23:25:37 [main] INFO  Service.GraphVisualizer - GraphVisualizer creado correctamente.
+2025-10-27 23:25:37 [main] INFO  Service.GraphVisualizer - Mostrando ventana del grafo...
+2025-10-27 23:25:37 [main] INFO  Main - Visualización del grafo completada.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer - Creando ventana Swing para mostrar el grafo.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer.GraphPanel - GraphPanel inicializado correctamente con 13 aristas.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer - Ventana del grafo mostrada exitosamente.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer.GraphPanel - Iniciando dibujo del grafo con 10 nodos.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer.GraphPanel - Grafo dibujado exitosamente.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer.GraphPanel - Iniciando dibujo del grafo con 10 nodos.
+2025-10-27 23:25:37 [AWT-EventQueue-0] INFO  Service.GraphVisualizer.GraphPanel - Grafo dibujado exitosamente.
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=B, edad=21, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: B
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=3, nombre=C, edad=22, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: C
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=4, nombre=D, edad=23, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: D
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=5 al perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 1 -> 2 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=1 con calidad=5 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 1 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=3 con calidad=4 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 3 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=4 al perfil ID=3
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 3 -> 2 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=4 con calidad=2 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 4 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=2 al perfil ID=4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 4 -> 2 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (sin filtros) para userID: -1
+2025-10-27 23:32:20 [Test worker] ERROR Model.MotorSugerencias - ID de usuario inválido: -1
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (género) para userID: 1, filtroGenero: 
+2025-10-27 23:32:20 [Test worker] ERROR Model.MotorSugerencias - Género inválido recibido: 
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (edad) para userID: 1, edadMin: 5, edadMax: 3
+2025-10-27 23:32:20 [Test worker] ERROR Model.MotorSugerencias - Rango de edad inválido recibido: edadMin=5, edadMax=3
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (género y edad) para userID: 1, filtroGenero: null, edadMin: 5, edadMax: 3
+2025-10-27 23:32:20 [Test worker] ERROR Model.MotorSugerencias - Género inválido recibido: null
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=B, edad=21, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: B
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=3, nombre=C, edad=22, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: C
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=4, nombre=D, edad=23, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: D
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=5 al perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 1 -> 2 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=1 con calidad=5 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 1 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=3 con calidad=4 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 3 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=4 al perfil ID=3
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 3 -> 2 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=4 con calidad=2 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 4 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=2 al perfil ID=4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 4 -> 2 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (edad) para userID: 1, edadMin: 23, edadMax: 30
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Generando sugerencias para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 3
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Se generaron 1 sugerencias para userID 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Sugerencias generadas correctamente (edad) para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=B, edad=21, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: B
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=3, nombre=C, edad=22, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: C
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=4, nombre=D, edad=23, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: D
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=5 al perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 1 -> 2 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=1 con calidad=5 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 1 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=3 con calidad=4 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 3 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=4 al perfil ID=3
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 3 -> 2 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=4 con calidad=2 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 4 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=2 al perfil ID=4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 4 -> 2 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (sin filtros) para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Generando sugerencias para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 3
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Se generaron 2 sugerencias para userID 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Sugerencias generadas correctamente (sin filtros) para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=B, edad=21, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: B
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=3, nombre=C, edad=22, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: C
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=4, nombre=D, edad=23, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: D
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=5 al perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 1 -> 2 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=1 con calidad=5 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 1 (calidad=5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=3 con calidad=4 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 3 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=4 al perfil ID=3
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 3 -> 2 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=4 con calidad=2 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 4 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=2 al perfil ID=4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 4 -> 2 (calidad=2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Iniciando sugerirAmigos (género) para userID: 1, filtroGenero: Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Generando sugerencias para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 3
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Se generaron 1 sugerencias para userID 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.MotorSugerencias - Sugerencias generadas correctamente (género) para userID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=-5, nombre=null, edad=-1, genero=null
+2025-10-27 23:32:20 [Test worker] ERROR Model.Perfil - Intento de crear perfil con ID inválido: -5
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Desconocido
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=Ana, edad=22, genero=F
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Ana
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Nombre actualizado correctamente: Ana López
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Edad actualizada correctamente a 30
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Género actualizado correctamente: Femenino
+2025-10-27 23:32:20 [Test worker] ERROR Model.Perfil - Intento de establecer ID inválido: -10
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=X
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=1 con tamaño=10
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=X
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=4 al perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 1 -> 2 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Calidad de amistad entre 1 y 2: 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Calidad de amistad entre 1 y 999: 0
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=7, nombre=A, edad=20, genero=X
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=7, nombre=B, edad=25, genero=Y
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: B
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=8, nombre=C, edad=22, genero=Z
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: C
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=A, edad=20, genero=X
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: A
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=B, edad=21, genero=Y
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: B
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil creado exitosamente: A (ID: 1)
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfiles guardados exitosamente en archivo: perfiles.json
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil creado exitosamente: B (ID: 2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfiles guardados exitosamente en archivo: perfiles.json
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=2 con calidad=4 al perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 1 -> 2 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Agregando amigo ID=1 con calidad=4 al perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Amigo agregado correctamente: 2 -> 1 (calidad=4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Lazo de amistad creado entre ID 1 y ID 2 con calidad 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=Ana, edad=22, genero=F
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Ana
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil creado exitosamente: Ana (ID: 1)
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfiles guardados exitosamente en archivo: perfiles.json
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:32:20 [Test worker] ERROR Model.RedSocial - ID inválido al buscar perfil: -1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=Carlos, edad=30, genero=M
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Carlos
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil creado exitosamente: Carlos (ID: 2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfiles guardados exitosamente en archivo: perfiles.json
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil eliminado exitosamente con ID: 2
+2025-10-27 23:32:20 [Test worker] ERROR Model.RedSocial - Intento de búsqueda sin usuarios cargados.
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Mapa de usuarios limpiado antes de cargar.
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Intentando cargar archivo perfiles.json...
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Archivo encontrado en classpath.
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Iniciando carga de perfiles desde JSON...
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=1, nombre=Ana López, edad=22, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Ana López
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Ana López (ID: 1)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=2, nombre=Carlos Pérez, edad=25, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Carlos Pérez
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Carlos Pérez (ID: 2)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=3, nombre=María Gómez, edad=20, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: María Gómez
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: María Gómez (ID: 3)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=4, nombre=Luis Rodríguez, edad=28, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Luis Rodríguez
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Luis Rodríguez (ID: 4)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=5, nombre=Sofía Martínez, edad=24, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Sofía Martínez
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Sofía Martínez (ID: 5)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=6, nombre=Andrés Herrera, edad=27, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Andrés Herrera
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Andrés Herrera (ID: 6)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=7, nombre=Valentina Ruiz, edad=21, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Valentina Ruiz
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Valentina Ruiz (ID: 7)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=8, nombre=Diego Ramírez, edad=26, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Diego Ramírez
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Diego Ramírez (ID: 8)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=9, nombre=Camila Torres, edad=23, genero=Femenino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Camila Torres
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Camila Torres (ID: 9)
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Creando nuevo perfil con ID=10, nombre=Javier Morales, edad=29, genero=Masculino
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Perfil creado correctamente: Javier Morales
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfil cargado: Javier Morales (ID: 10)
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 1 y 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 1 y 3
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 1 y 5
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 2 y 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 2 y 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 2 y 6
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 3 y 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 3 y 7
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 4 y 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 4 y 5
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 4 y 8
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 5 y 1
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 5 y 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 5 y 9
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 6 y 2
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 6 y 8
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 7 y 3
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 7 y 9
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 8 y 4
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 8 y 6
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 8 y 10
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 9 y 5
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 9 y 7
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 9 y 10
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 10 y 8
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Amistad añadida entre 10 y 9
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=1 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=1
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=2 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=2
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=3 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=3
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=4 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=4
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=5 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=5
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=6 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=6
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=7 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=7
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=8 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=8
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=9 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=9
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Construyendo árbol de unión para perfil ID=10 con tamaño=11
+2025-10-27 23:32:20 [Test worker] INFO  Model.Perfil - Árbol construido correctamente para el perfil ID=10
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Perfiles cargados exitosamente desde archivo JSON.
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Lector de archivo cerrado correctamente.
+2025-10-27 23:32:20 [Test worker] INFO  Model.RedSocial - Buscando perfil con ID: 1
+2025-10-27 23:32:20 [Test worker] INFO  Service.GraphVisualizer - Inicializando GraphVisualizer con 2 nodos y 1 aristas.
+2025-10-27 23:32:20 [Test worker] INFO  Service.GraphVisualizer - GraphVisualizer creado correctamente.
+2025-10-27 23:32:20 [Test worker] INFO  Service.GraphVisualizer - Inicializando GraphVisualizer con 0 nodos y 1 aristas.
+2025-10-27 23:32:20 [Test worker] ERROR Service.GraphVisualizer - Error al crear el visualizador: El número de nodos debe ser mayor a 0.
+java.lang.IllegalArgumentException: El número de nodos debe ser mayor a 0.
+	at Service.GraphVisualizer.<init>(GraphVisualizer.java:36)
+	at Service.GraphVisualizerTest.lambda$constructorValidatesArguments$0(GraphVisualizerTest.java:21)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at Service.GraphVisualizerTest.constructorValidatesArguments(GraphVisualizerTest.java:21)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor$CollectAllTestClassesExecutor.processAllTestClasses(JUnitPlatformTestClassProcessor.java:124)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor$CollectAllTestClassesExecutor.access$000(JUnitPlatformTestClassProcessor.java:99)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor.stop(JUnitPlatformTestClassProcessor.java:94)
+	at org.gradle.api.internal.tasks.testing.SuiteTestClassProcessor.stop(SuiteTestClassProcessor.java:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:92)
+	at jdk.proxy1/jdk.proxy1.$Proxy4.stop(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$3.run(TestWorker.java:200)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:132)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
+2025-10-27 23:32:20 [Test worker] INFO  Service.GraphVisualizer - Inicializando GraphVisualizer con 2 nodos y 0 aristas.
+2025-10-27 23:32:20 [Test worker] ERROR Service.GraphVisualizer - Error al crear el visualizador: La lista de aristas no puede ser nula.
+java.lang.IllegalArgumentException: La lista de aristas no puede ser nula.
+	at Service.GraphVisualizer.<init>(GraphVisualizer.java:39)
+	at Service.GraphVisualizerTest.lambda$constructorValidatesArguments$1(GraphVisualizerTest.java:22)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:53)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3111)
+	at Service.GraphVisualizerTest.constructorValidatesArguments(GraphVisualizerTest.java:22)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor$CollectAllTestClassesExecutor.processAllTestClasses(JUnitPlatformTestClassProcessor.java:124)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor$CollectAllTestClassesExecutor.access$000(JUnitPlatformTestClassProcessor.java:99)
+	at org.gradle.api.internal.tasks.testing.junitplatform.JUnitPlatformTestClassProcessor.stop(JUnitPlatformTestClassProcessor.java:94)
+	at org.gradle.api.internal.tasks.testing.SuiteTestClassProcessor.stop(SuiteTestClassProcessor.java:63)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:36)
+	at org.gradle.internal.dispatch.ReflectionDispatch.dispatch(ReflectionDispatch.java:24)
+	at org.gradle.internal.dispatch.ContextClassLoaderDispatch.dispatch(ContextClassLoaderDispatch.java:33)
+	at org.gradle.internal.dispatch.ProxyDispatchAdapter$DispatchingInvocationHandler.invoke(ProxyDispatchAdapter.java:92)
+	at jdk.proxy1/jdk.proxy1.$Proxy4.stop(Unknown Source)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker$3.run(TestWorker.java:200)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.executeAndMaintainThreadName(TestWorker.java:132)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:103)
+	at org.gradle.api.internal.tasks.testing.worker.TestWorker.execute(TestWorker.java:63)
+	at org.gradle.process.internal.worker.child.ActionExecutionWorker.execute(ActionExecutionWorker.java:56)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:122)
+	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
+	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
